@@ -80,7 +80,8 @@
   .tile.port{aspect-ratio:4/5}
   .tile .cap{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font-size:12px;letter-spacing:.06em;background:linear-gradient(transparent,rgba(0,0,0,.75))}
   .stills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
-  .works{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
+  .works{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px}
+  @media (max-width:1150px) and (min-width:901px){.works{grid-template-columns:repeat(2,1fr);max-width:760px;margin-left:auto;margin-right:auto}}
   .work{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:14px;display:flex;flex-direction:column;transition:.25s}
   .work:hover{border-color:#4a3c2a;transform:translateY(-4px)}
   .reel{aspect-ratio:9/16;border-radius:14px;overflow:hidden;position:relative;cursor:pointer;background:#000}
@@ -89,7 +90,7 @@
   .reel.on .play{opacity:0}
   .reel.on:hover .play{opacity:1}
   .work .meta{padding:20px 8px 8px}
-  .work h3{font-size:27px;margin:14px 0 10px}
+  .work h3{font-size:23px;margin:14px 0 10px}
   .work p{color:var(--muted);font-size:14.5px}
   .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
   .tags span{font-size:12px;color:var(--gold2);background:rgba(201,153,90,.1);border-radius:6px;padding:4px 10px}
@@ -231,6 +232,19 @@
     <p class="lead">A few of our recent ad films for Reels &amp; Stories. Tap any ad to play it with sound.</p>
 
     <div class="works">
+      <article class="work">
+        <div class="reel" data-reel>
+          <video src="assets/ad-jordan.mp4" poster="assets/ad-jordan-poster.jpg" muted loop playsinline preload="metadata"></video>
+          <span class="play">&#9654; Play with sound</span>
+        </div>
+        <div class="meta">
+          <span class="badge">Sneakers &middot; Spec ad</span>
+          <h3>Air Jordan 13 &mdash; Panther Mode</h3>
+          <p>A fast, beat-driven street-court film. The glowing "panther eye" hooks in the first second, every cut hits on a bass boom, and it ends on a "Cash on Delivery" end card.</p>
+          <div class="tags"><span>9:16 Reels</span><span>Fast-paced</span><span>10 sec</span></div>
+        </div>
+      </article>
+
       <article class="work">
         <div class="reel" data-reel>
           <video src="assets/ad-sauvage.mp4" poster="assets/ad-sauvage-poster.jpg" muted loop playsinline preload="metadata"></video>

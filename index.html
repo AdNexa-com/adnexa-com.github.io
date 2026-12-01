@@ -80,8 +80,9 @@
   .tile.port{aspect-ratio:4/5}
   .tile .cap{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font-size:12px;letter-spacing:.06em;background:linear-gradient(transparent,rgba(0,0,0,.75))}
   .stills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
-  .works{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px}
-  @media (max-width:1150px) and (min-width:901px){.works{grid-template-columns:repeat(2,1fr);max-width:760px;margin-left:auto;margin-right:auto}}
+  .works{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:50px;max-width:980px;margin-left:auto;margin-right:auto}
+  .works>.work{flex:0 1 calc((100% - 36px)/3)}
+  @media (max-width:1150px) and (min-width:901px){.works{max-width:760px}.works>.work{flex-basis:calc((100% - 18px)/2)}}
   .work{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:14px;display:flex;flex-direction:column;transition:.25s}
   .work:hover{border-color:#4a3c2a;transform:translateY(-4px)}
   .reel{aspect-ratio:9/16;border-radius:14px;overflow:hidden;position:relative;cursor:pointer;background:#000}
@@ -125,7 +126,8 @@
     .hero .wrap{grid-template-columns:1fr}
     .grid3,.brief,.why{grid-template-columns:1fr}
     .gallery{grid-template-columns:repeat(2,1fr)}
-    .works{grid-template-columns:1fr;max-width:420px;margin-left:auto;margin-right:auto}
+    .works{max-width:420px}
+    .works>.work{flex-basis:100%}
     .stills{grid-template-columns:1fr 1fr}
     .steps{grid-template-columns:1fr 1fr;gap:10px}
     section{padding:80px 0}
@@ -232,6 +234,19 @@
     <p class="lead">A few of our recent ad films for Reels &amp; Stories. Tap any ad to play it with sound.</p>
 
     <div class="works">
+      <article class="work">
+        <div class="reel" data-reel>
+          <video src="assets/ad-seiko.mp4" poster="assets/ad-seiko-poster.jpg" muted loop playsinline preload="metadata"></video>
+          <span class="play">&#9654; Play with sound</span>
+        </div>
+        <div class="meta">
+          <span class="badge">Watches &middot; Spec ad</span>
+          <h3>Seiko Presage &mdash; Desert Time</h3>
+          <p>An old-Western desert film where only the wrist is shown. "No battery. Runs on your wrist." hooks in the first second, each feature lands on a bass boom, and it ends on a "Cash on Delivery" end card.</p>
+          <div class="tags"><span>9:16 Reels</span><span>Western mood</span><span>15 sec</span></div>
+        </div>
+      </article>
+
       <article class="work">
         <div class="reel" data-reel>
           <video src="assets/ad-jordan.mp4" poster="assets/ad-jordan-poster.jpg" muted loop playsinline preload="metadata"></video>
